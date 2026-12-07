@@ -1,0 +1,11 @@
+
+node_modules/
+frontend/dist/
+frontend/.env
+backend/config/config.local.php
+backend/storage/private/*
+!backend/storage/private/.htaccess
+!backend/storage/private/.gitkeep
+
+# Project backups
+backups/
