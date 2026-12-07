@@ -1,0 +1,11 @@
+Options -Indexes
+<IfModule mod_php.c>
+  php_value upload_max_filesize 8M
+  php_value post_max_size 48M
+  php_value max_file_uploads 20
+</IfModule>
+<IfModule mod_php8.c>
+  php_value upload_max_filesize 8M
+  php_value post_max_size 48M
+  php_value max_file_uploads 20
+</IfModule>
